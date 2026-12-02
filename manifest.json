@@ -1,0 +1,18 @@
+{
+  "name": "Wokey 实时看板",
+  "short_name": "Wokey 看板",
+  "description": "随时随地手机查看 Wokey 账户余额、消耗趋势与调用计费明细",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f131a",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
